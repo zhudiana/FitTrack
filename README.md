@@ -1,4 +1,4 @@
-# FitTrack 🚀
+# FitTrack
 
 FitTrack is a personal fitness-tracking web app built as a learning-by-building project. The repository is intentionally developed in public to demonstrate practical full-stack patterns using FastAPI (backend) and a Vite + React + TypeScript frontend.
 
