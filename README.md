@@ -32,7 +32,7 @@ FitTrack is a personal fitness-tracking web app built as a learning-by-building 
 
 - **Backend:** FastAPI (see [Backend/requirements.txt](Backend/requirements.txt))
 - **Frontend:** React + TypeScript + Vite (see [Frontend/package.json](Frontend/package.json))
-- **Database:** PostgreSQL (local or hosted)
+- **Database:** PostgreSQL
 - **Other:** Git, REST APIs, environment-based configuration
 
 ---
