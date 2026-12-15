@@ -10,6 +10,7 @@ FitTrack is a personal fitness-tracking web app built with FastAPI (backend) and
 - [Tech Stack](#tech-stack)
 - [Project Structure](#project-structure)
 - [Quickstart](#quickstart)
+  - [Docker Compose](#docker-compose)
   - [Backend](#backend)
   - [Frontend](#frontend)
 - [Development Notes](#development-notes)
@@ -42,8 +43,11 @@ FitTrack is a personal fitness-tracking web app built with FastAPI (backend) and
 ```text
 FitTrack/
 ├── Backend/        # FastAPI backend (Python)
+│   ├── Dockerfile
 │   └── app/
 ├── Frontend/       # Vite + React + TypeScript
+│   └── Dockerfile
+├── docker-compose.yml
 ├── assets/         # screenshots and other static assets used in README
 └── README.md
 ```
@@ -53,6 +57,25 @@ FitTrack/
 ## Quickstart
 
 Below are minimal steps to run the app locally for development. They assume you have Python 3.10+ and Node.js/npm installed.
+
+### Docker Compose
+
+Docker Compose runs the frontend and backend containers. It does not start PostgreSQL, so make sure a PostgreSQL server is running and accessible to the backend.
+
+1. Create `Backend/.env` with the backend's required settings, including `DATABASE_URL`. Do not commit this file. If PostgreSQL runs on your Windows host, use `host.docker.internal` as the database hostname instead of `localhost`.
+2. From the repository root, build and start the services:
+
+```powershell
+docker compose up --build
+```
+
+3. Open the frontend at `http://localhost:5173`. The backend API documentation is at `http://localhost:8000/docs`.
+
+Press `Ctrl+C` to stop the services. To remove the containers afterward, run:
+
+```powershell
+docker compose down
+```
 
 ### Backend
 
