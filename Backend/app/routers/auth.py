@@ -1,4 +1,4 @@
-from typing import Annotated, Literal, Optional
+from typing import Annotated
 from passlib.context import CryptContext
 from fastapi import APIRouter, Depends, status, HTTPException
 from sqlalchemy.exc import IntegrityError

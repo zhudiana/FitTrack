@@ -1,10 +1,12 @@
 from typing import Annotated
+
 from fastapi import Depends, HTTPException, status
-from app.core.config import ALGORITHM, SECRET_KEY
-from app.db.database import SessionLocal
-from sqlalchemy.orm import Session
 from fastapi.security import OAuth2PasswordBearer
 from jose import JWTError, jwt
+from sqlalchemy.orm import Session
+
+from app.core.config import ALGORITHM, SECRET_KEY
+from app.db.database import SessionLocal
 
 
 def get_db():

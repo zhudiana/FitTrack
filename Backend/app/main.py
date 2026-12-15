@@ -1,9 +1,9 @@
 from fastapi import FastAPI
-from app.routers import auth, measurement, google_auth
-from app.db import models
-from app.db.database import engine
 from fastapi.middleware.cors import CORSMiddleware
 
+from app.db import models
+from app.db.database import engine
+from app.routers import auth, google_auth, measurement
 
 app = FastAPI()
 
