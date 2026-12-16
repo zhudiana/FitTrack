@@ -1,22 +1,32 @@
-# FitTrack 🚀
+# FitTrack
 
 FitTrack is a personal fitness-tracking web app built with FastAPI (backend) and a Vite + React + TypeScript frontend.
 
 ---
 
-## Table of Contents
+## Screenshots
 
-- [Features](#features)
-- [Tech Stack](#tech-stack)
-- [Project Structure](#project-structure)
-- [Quickstart](#quickstart)
-  - [Docker Compose](#docker-compose)
-  - [Backend](#backend)
-  - [Frontend](#frontend)
-- [Development Notes](#development-notes)
-- [Screenshots](#screenshots)
-- [Contributing](#contributing)
-- [License](#license)
+<p align="center">
+	<img src="assets/thumbnail.jpg" alt="Thumbnail" width="320" />
+</p>
+
+<p align="center">
+	<img src="assets/signup-page.jpg" alt="signup page" width="320" />
+</p>
+
+<p align="center">
+	<img src="assets/login-page.jpg" alt="login page" width="320" />
+</p>
+
+Gallery:
+
+<p align="center">
+	<img src="assets/pic1.png" alt="Screenshot 1" width="520" />
+	<img src="assets/pic2.png" alt="Screenshot 2" width="520" />
+	<img src="assets/pic3.png" alt="Screenshot 3" width="520" />
+</p>
+
+---
 
 ---
 
@@ -125,22 +135,6 @@ The default Vite dev server runs on `http://localhost:5173` and CORS is already 
 - The FastAPI app is in `Backend/app/main.py` and exposes routers declared under `Backend/app/routers/`.
 - The frontend entry is `Frontend/src/main.tsx` and uses Vite for HMR during development.
 - Environment-specific settings and secrets should be provided via environment variables or a .env file; avoid committing secrets.
-
----
-
-## Screenshots
-
-<p align="center">
-	<img src="assets/thumbnail.jpg" alt="Thumbnail" width="320" />
-</p>
-
-Gallery:
-
-<p align="center">
-	<img src="assets/pic1.png" alt="Screenshot 1" width="520" />
-	<img src="assets/pic2.png" alt="Screenshot 2" width="520" />
-	<img src="assets/pic3.png" alt="Screenshot 3" width="520" />
-</p>
 
 ---
 
