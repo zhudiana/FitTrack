@@ -11,11 +11,11 @@ FitTrack is a personal fitness-tracking web app built with FastAPI (backend) and
 </p>
 
 <p align="center">
-	<img src="assets/signup-page.png" alt="signup page" width="320" />
+	<img src="assets/signup-page.png" alt="signup page" width="520" />
 </p>
 
 <p align="center">
-	<img src="assets/login-page.png" alt="login page" width="320" />
+	<img src="assets/login-page.png" alt="login page" width="520" />
 </p>
 
 Gallery:
